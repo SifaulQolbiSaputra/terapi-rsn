@@ -1,3 +1,4 @@
+// src/components/Hero.jsx
 import HeroBg from '../assets/Background-Hero.jpg';
 
 const Hero = () => {
@@ -11,34 +12,34 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-cover bg-center bg-no-repeat bg-yellow-100 min-h-[80vh] sm:min-h-[90vh] flex items-center"
+      className="relative pt-16 overflow-hidden bg-cover bg-center bg-no-repeat"
       style={{ backgroundImage: `url(${HeroBg})` }}
     >
-      {/* Overlay gradient agar teks lebih jelas */}
-      <div className="absolute inset-0 bg-black/40"></div>
+      {/* Overlay tipis untuk meningkatkan kontras teks */}
+      <div className="absolute inset-0 bg-black/30"></div>
 
-      {/* Content wrapper */}
-      <div className="relative z-10 w-full px-6 sm:px-12 lg:px-20">
-        <div className="flex flex-col items-center md:items-start md:w-1/2">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 relative z-10">
+        <div className="text-center md:text-left">
           {/* Branding */}
-          <div className="mb-6 text-center md:text-left">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black mb-2 text-white drop-shadow-lg">
+          <div className="mb-6">
+            <h1 className="text-5xl md:text-6xl font-black mb-2 text-white drop-shadow-lg">
               TERAPI <span className="text-yellow-400">RSN</span>
             </h1>
-            <div className="text-lg sm:text-xl font-bold text-red-400 mb-1 drop-shadow-lg">
+            <div className="text-xl font-bold text-red-400 mb-1 drop-shadow-lg">
               YANMU METHOD
             </div>
-            <div className="text-xs sm:text-sm font-semibold text-white/90 tracking-wider drop-shadow">
+            <div className="text-sm font-semibold text-white/90 tracking-wider drop-shadow">
               TRADITIONAL MEDICAL HACKING
             </div>
           </div>
 
           {/* Headline */}
-          <h2 className="text-2xl sm:text-3xl font-bold text-white drop-shadow-lg mb-4 text-center md:text-left">
+          <h2 className="text-3xl font-bold text-white drop-shadow-lg mb-4">
             Totok Saraf dan Sangkal Putung
           </h2>
-          <p className="text-base sm:text-lg text-white/90 drop-shadow mb-8 max-w-2xl text-center md:text-left">
-            Solusi terapi tradisional untuk berbagai keluhan kesehatan dengan metode yang telah terbukti efektif dan aman.
+          <p className="text-lg text-white/90 drop-shadow mb-8">
+            Solusi terapi tradisional untuk berbagai keluhan kesehatan dengan
+            metode yang telah terbukti efektif dan aman.
           </p>
 
           {/* CTA Buttons */}
