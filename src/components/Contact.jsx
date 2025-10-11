@@ -1,4 +1,4 @@
-import { Phone, MapPin, Clock } from 'lucide-react';
+import { Phone, MapPin, Clock, ExternalLink } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -19,37 +19,46 @@ const Contact = () => {
           {/* Contact Cards */}
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* Phone */}
-            <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-yellow-200">
+            <a
+              href="https://wa.me/6287879053719"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-white p-8 rounded-xl shadow-lg border-2 border-yellow-200 hover:border-yellow-400 hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer block"
+            >
               <Phone className="w-12 h-12 text-yellow-500 mb-4" />
-              <h3 className="text-2xl font-bold text-gray-800 mb-4">Telepon</h3>
-              <a 
-                href="tel:087879053719" 
-                className="text-2xl font-bold text-yellow-600 hover:text-yellow-700 transition"
-              >
+              <h3 className="text-2xl font-bold text-gray-800 mb-4">Telepon / WhatsApp</h3>
+              <p className="text-2xl font-bold text-yellow-600 mb-2">
                 0878-7905-3719
-              </a>
-              <p className="text-gray-600 mt-4">
-                Hubungi kami untuk konsultasi dan membuat janji
               </p>
-            </div>
+              <p className="text-gray-600">
+                Klik untuk membuka WhatsApp dan langsung chat dengan kami 
+              </p>
+            </a>
 
             {/* Address */}
-            <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-yellow-200">
+            <a
+              href="https://maps.app.goo.gl/isK7bQCuYULoeVPi7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-white p-8 rounded-xl shadow-lg border-2 border-yellow-200 hover:border-yellow-400 hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer block"
+            >
               <MapPin className="w-12 h-12 text-yellow-500 mb-4" />
-              <h3 className="text-2xl font-bold text-gray-800 mb-4">Alamat</h3>
+              <h3 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+                Alamat <ExternalLink className="w-5 h-5 text-yellow-500" />
+              </h3>
               <p className="text-lg text-gray-700 font-semibold mb-2">
-                Jl. Mastrip, RT.4/RW.3, Warugunung,  
+                Jl. Mastrip, RT.4/RW.3, Warugunung, GG IX B, No 20, Kec. Karangpilang, Surabaya
               </p>
-              <p className="text-lg text-gray-700 font-semibold">
-                GG IX B, No 20, Kec. Karangpilang, Surabaya
+              <p className="text-gray-600">
+                Klik untuk membuka lokasi di Google Maps 
               </p>
-            </div>
+            </a>
           </div>
 
           {/* Operating Hours */}
           <div className="mt-12 bg-white p-8 rounded-xl shadow-lg max-w-4xl mx-auto border-2 border-yellow-200">
-            <div className="flex items-start space-x-4">
-              <Clock className="w-8 h-8 text-yellow-500 flex-shrink-0 mt-1" />
+            <div className="flex flex-col md:flex-row items-start md:space-x-4 space-y-4 md:space-y-0">
+              <Clock className="w-12 h-12 text-yellow-500 flex-shrink-0" />
               <div>
                 <h3 className="text-2xl font-bold text-gray-800 mb-4">
                   Jam Operasional
@@ -78,10 +87,13 @@ const Contact = () => {
             Jangan biarkan keluhan kesehatan mengganggu aktivitas Anda
           </p>
           <a
-            href="tel:087879053719"
-            className="inline-block bg-white text-yellow-600 px-10 py-4 rounded-lg hover:bg-gray-100 transition font-bold text-lg shadow-xl"
+            href="https://wa.me/6287879053719"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex flex-col md:flex-row items-center justify-center bg-white text-yellow-600 px-10 py-4 rounded-lg hover:bg-gray-100 transition font-bold text-lg shadow-xl"
           >
-            Hubungi Sekarang: 0878-7905-3719
+            <span>Hubungi Sekarang:</span>
+            <span className="md:ml-2 mt-1 md:mt-0">0878-7905-3719</span>
           </a>
         </div>
       </section>

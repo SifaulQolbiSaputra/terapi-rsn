@@ -6,11 +6,11 @@ const About = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Illustration */}
-          <div className="h-96 flex items-center justify-center overflow-hidden rounded-3xl bg-gradient-to-br from-yellow-100 to-yellow-200 p-0">
+          <div className="flex items-center justify-center overflow-hidden rounded-3xl bg-gradient-to-br from-yellow-100 to-yellow-200">
             <img
               src={TerapiImg}
               alt="Ilustrasi Terapi RSN"
-              className="w-full h-full object-cover rounded-3xl"
+              className="w-full h-auto rounded-3xl object-cover md:h-[450px]"
             />
           </div>
 
@@ -20,10 +20,13 @@ const About = () => {
               Tentang Terapi RSN – Rumah Sehat Nusantara
             </h2>
             <p className="text-lg text-gray-600 mb-4">
-              Terapi RSN menggunakan <strong>Yanmu Method</strong> - sebuah pendekatan Traditional Medical Hacking yang menggabungkan teknik totok saraf dan sangkal putung untuk mengatasi berbagai keluhan kesehatan.
+              Terapi RSN menggunakan <strong>Yanmu Method</strong> — sebuah pendekatan Traditional Medical Hacking
+              yang menggabungkan teknik totok saraf dan sangkal putung untuk mengatasi berbagai keluhan kesehatan.
             </p>
             <p className="text-lg text-gray-600 mb-6">
-              Dengan pengalaman bertahun-tahun, kami telah membantu ratusan pasien mengatasi berbagai masalah kesehatan mulai dari stroke, saraf kejepit, asam lambung, patah tulang, hingga berbagai keluhan lainnya. Layanan kami diberikan dengan <strong>biaya seikhlasnya</strong>, agar semua orang dapat merasakan manfaat kesehatan.
+              Dengan pengalaman bertahun-tahun, kami telah membantu ratusan pasien mengatasi berbagai masalah kesehatan
+              mulai dari stroke, saraf kejepit, asam lambung, patah tulang, hingga berbagai keluhan lainnya. Layanan kami
+              diberikan dengan <strong>biaya seikhlasnya</strong>, agar semua orang dapat merasakan manfaat kesehatan.
             </p>
 
             {/* Quote Box */}
